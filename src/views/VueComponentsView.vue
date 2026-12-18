@@ -10,10 +10,15 @@
     <testBadge />
     <testBreadcrumb />
     <testButton />
+    <testCard />
     <testChip />
     <testIcon />
+    <testLink />
+    <testModal />
+    <testSelect />
     <testSwitch />
     <testSkeleton />
+    <testTabNavigation />
     <testTable />
   </section>
 </template>
