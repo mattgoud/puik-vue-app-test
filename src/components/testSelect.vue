@@ -18,7 +18,8 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-const options = ['France', 'Germany', 'Italy', 'Spain', 'Portugal']
+// PuikSelect expects objects: plain strings render "No results matched".
+const options = ['France', 'Germany', 'Italy', 'Spain', 'Portugal'].map((label) => ({ label, value: label }))
 const single = ref('France')
 const searched = ref('')
 const multi = ref<string[]>([])

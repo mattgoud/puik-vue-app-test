@@ -67,5 +67,6 @@ import { ref } from 'vue'
 // Escape on the open list closes the list only, not the modal around it.
 const open = ref<'feedback' | 'destructive' | 'dialog' | 'select' | null>(null)
 const country = ref('France')
-const countries = ['France', 'Germany', 'Italy', 'Spain', 'Portugal', 'Belgium', 'Netherlands', 'Austria']
+// PuikSelect expects objects: plain strings render "No results matched".
+const countries = ['France', 'Germany', 'Italy', 'Spain', 'Portugal', 'Belgium', 'Netherlands', 'Austria'].map((label) => ({ label, value: label }))
 </script>
