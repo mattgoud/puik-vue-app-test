@@ -17,7 +17,11 @@
       @button-main="open = null"
       @button-second="open = null"
     >
+      <template #title-icon="{ fontSize }">
+        <puik-icon icon="cloud" :font-size="fontSize" class="text-[#5c92aa]" />
+      </template>
       <p>The title wraps; the icon and the close button stay on its first line.</p>
+      <p>The title icon comes from the `title-icon` slot, colored with a Tailwind class (`text-[#5c92aa]`, the ocean-blue-700 value: the puik-theme tokens are not Tailwind colors in the app).</p>
     </puik-modal>
 
     <puik-modal
