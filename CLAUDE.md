@@ -16,7 +16,7 @@ It is a test harness, not a product — components live as `testXxx.vue` demo fi
 - **Vue 3.5** + **Vue Router 5** + **Pinia** (entry: `src/main.ts`)
 - **Vite 8** build, **Vitest** unit tests, **TypeScript** (`vue-tsc`)
 - **Tailwind CSS v4** via the `@tailwindcss/vite` plugin
-- **Puik 2.8.1** (`puik-components`, `puik-theme`, `puik-web-components`, `puik-resolver`)
+- **Puik 2.9** (`puik-components` and `puik-web-components` 2.9, `puik-theme` 3.0, `puik-resolver` 10)
 - **pnpm** is the package manager — always use `pnpm`, never `npm`/`yarn`
 
 ## Commands
@@ -43,17 +43,16 @@ pnpm format       # prettier on src/
 
 ## Styling conventions / gotchas
 
-- **Puik 2.8 uses Tailwind v4.** The old `@prestashopcorp/puik-tailwind-preset`
-  and `tailwind.config.js`/`postcss.config.js` are obsolete since Puik 2.6 — do
+- **Puik uses Tailwind v4.** The old `@prestashopcorp/puik-tailwind-preset`
+  and `tailwind.config.js`/`postcss.config.js` are obsolete since Puik 2.6: do
   not reintroduce them. Theme tokens ship as compiled CSS in `puik-theme`.
 - **`src/style.css` import order matters.** `@import "@prestashopcorp/puik-theme"`
   must come **before** `@import "tailwindcss"`, because `puik-theme` emits font
   `@import url()` statements (IBM Plex, Material Symbols) that must precede every
   other CSS rule. Reversing the order makes PostCSS drop the icon font.
-- **Known harmless warning:** the production build prints one
-  `Invalid media query` warning from `@media (max-width:var(--screen-xs))` inside
-  `puik-theme@2.8.1`. It is an upstream Puik bug (reported in
-  PrestaShopCorp/puik#527), not ours — do not try to fix it here.
+- **Typography inherits its color** since `puik-theme` 3.0: a `puik-h2` takes
+  the color of its parent (here the `body` color of `src/assets/base.css`), no
+  longer a forced `primary`.
 
 ## Repo conventions
 

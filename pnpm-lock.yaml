@@ -15,17 +15,17 @@ importers:
   .:
     dependencies:
       '@prestashopcorp/puik-components':
-        specifier: ^2.8.1
-        version: 2.8.1(vue@3.5.48(typescript@6.0.3))
+        specifier: ^2.9.0
+        version: 2.9.0(vue@3.5.48(typescript@6.0.3))
       '@prestashopcorp/puik-resolver':
-        specifier: ^9.0.1
-        version: 9.0.1(@prestashopcorp/puik-components@2.8.1(vue@3.5.48(typescript@6.0.3)))(@prestashopcorp/puik-theme@2.8.1)(unplugin-vue-components@28.8.0(@babel/parser@7.29.20)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
+        specifier: ^10.0.0
+        version: 10.0.0(@prestashopcorp/puik-components@2.9.0(vue@3.5.48(typescript@6.0.3)))(@prestashopcorp/puik-theme@3.0.0)(unplugin-vue-components@28.8.0(@babel/parser@7.29.20)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       '@prestashopcorp/puik-theme':
-        specifier: ^2.8.1
-        version: 2.8.1
+        specifier: ^3.0.0
+        version: 3.0.0
       '@prestashopcorp/puik-web-components':
-        specifier: ^2.8.1
-        version: 2.8.1(typescript@6.0.3)
+        specifier: ^2.9.0
+        version: 2.9.0(typescript@6.0.3)
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.4(@types/node@22.20.5)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.0))
@@ -646,24 +646,24 @@ packages:
   '@popperjs/core@2.11.8':
     resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
 
-  '@prestashopcorp/puik-components@2.8.1':
-    resolution: {integrity: sha512-6cdREDi1yfbnIW1K9H1RQE7lMiDVsMqpfuTZ9keegZGfT/SLW0mehkL1obzyff3OD4YUEAVFyALfWGh+nn/m/A==}
+  '@prestashopcorp/puik-components@2.9.0':
+    resolution: {integrity: sha512-UxZO6BW8xciXuuZEY0aXH+lbKszjbUjAxgVNoHIEM1GqI0mnyZeZpia+S4epovIGtOLFn98mJzftZ9rEx6YwDw==}
     peerDependencies:
       vue: ^3.3.7
 
-  '@prestashopcorp/puik-resolver@9.0.1':
-    resolution: {integrity: sha512-wNmleLwFvwPkXIPC2/56dDycnHzNIvyu94pEvMFwmOxTgKbxnkaNsvmckCpbS4t3LfAL/5i6MoNrZDPP/spEhQ==}
+  '@prestashopcorp/puik-resolver@10.0.0':
+    resolution: {integrity: sha512-+6Z3ffrkpLvr+fMP1kehDYOCNG0pBuhQK3dxYiLqTmMCwJHSX3fqDLW1jkHsBHnvIXRCpXwb/DEfuya9IkTcGA==}
     peerDependencies:
-      '@prestashopcorp/puik-components': 2.8.1
-      '@prestashopcorp/puik-theme': 2.8.1
+      '@prestashopcorp/puik-components': ^2.9.0
+      '@prestashopcorp/puik-theme': ^3.0.0
       unplugin-vue-components: ^28.7.0
       vue: ^3.3.7
 
-  '@prestashopcorp/puik-theme@2.8.1':
-    resolution: {integrity: sha512-ub3Q32ixfohrqpLQ6Dj7zhPE50EhQTv1BQ1ay8Df3ie55brDvJZSqofHS1q5zpSFfbTjUzzEi1fn6K4DkEC+uQ==}
+  '@prestashopcorp/puik-theme@3.0.0':
+    resolution: {integrity: sha512-E8AWlLqcwkcrpM/W8PA55FyA/YYbv8t+KAWclTdjP2ZxMv26fV8uh1YoWPQ6jqVDXwVu0QZGVmQmvvOrzz3JcQ==}
 
-  '@prestashopcorp/puik-web-components@2.8.1':
-    resolution: {integrity: sha512-iTLp/MUw7qZZr807xESlDAcwT/q3+LVdAU4lZYf4ifKMP1nQOXRU4JvbVGPbl1YTVbPqUsQ6CJz9unEC+CldsA==}
+  '@prestashopcorp/puik-web-components@2.9.0':
+    resolution: {integrity: sha512-em78h0DqNEHAOG62WxPiuSH0sRoE648oS69araFcFPt9kvuJ2MPO5XY4IKG8ydHRaPGwHbZctUNoIkRwNri0YQ==}
 
   '@rolldown/binding-android-arm-eabi@1.5.1':
     resolution: {integrity: sha512-ZGJ1GJMeVhFHiNbnHbct7YzanG2lBXfP1hiKVck278QOe2jQhPttXQ+euA1UbwrR9QgL057bMzJZVICpFnbXAQ==}
@@ -3474,11 +3474,11 @@ snapshots:
 
   '@popperjs/core@2.11.8': {}
 
-  '@prestashopcorp/puik-components@2.8.1(vue@3.5.48(typescript@6.0.3))':
+  '@prestashopcorp/puik-components@2.9.0(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@headlessui/vue': 1.7.23(vue@3.5.48(typescript@6.0.3))
       '@popperjs/core': 2.11.8
-      '@prestashopcorp/puik-theme': 2.8.1
+      '@prestashopcorp/puik-theme': 3.0.0
       '@vueuse/components': 11.3.0(vue@3.5.48(typescript@6.0.3))
       '@vueuse/core': 10.11.1(vue@3.5.48(typescript@6.0.3))
       embla-carousel: 8.6.0
@@ -3490,19 +3490,19 @@ snapshots:
     transitivePeerDependencies:
       - '@vue/composition-api'
 
-  '@prestashopcorp/puik-resolver@9.0.1(@prestashopcorp/puik-components@2.8.1(vue@3.5.48(typescript@6.0.3)))(@prestashopcorp/puik-theme@2.8.1)(unplugin-vue-components@28.8.0(@babel/parser@7.29.20)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))':
+  '@prestashopcorp/puik-resolver@10.0.0(@prestashopcorp/puik-components@2.9.0(vue@3.5.48(typescript@6.0.3)))(@prestashopcorp/puik-theme@3.0.0)(unplugin-vue-components@28.8.0(@babel/parser@7.29.20)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))':
     dependencies:
-      '@prestashopcorp/puik-components': 2.8.1(vue@3.5.48(typescript@6.0.3))
-      '@prestashopcorp/puik-theme': 2.8.1
+      '@prestashopcorp/puik-components': 2.9.0(vue@3.5.48(typescript@6.0.3))
+      '@prestashopcorp/puik-theme': 3.0.0
       unplugin-vue-components: 28.8.0(@babel/parser@7.29.20)(vue@3.5.48(typescript@6.0.3))
       vue: 3.5.48(typescript@6.0.3)
 
-  '@prestashopcorp/puik-theme@2.8.1': {}
+  '@prestashopcorp/puik-theme@3.0.0': {}
 
-  '@prestashopcorp/puik-web-components@2.8.1(typescript@6.0.3)':
+  '@prestashopcorp/puik-web-components@2.9.0(typescript@6.0.3)':
     dependencies:
-      '@prestashopcorp/puik-components': 2.8.1(vue@3.5.48(typescript@6.0.3))
-      '@prestashopcorp/puik-theme': 2.8.1
+      '@prestashopcorp/puik-components': 2.9.0(vue@3.5.48(typescript@6.0.3))
+      '@prestashopcorp/puik-theme': 3.0.0
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@vue/composition-api'
