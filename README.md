@@ -14,7 +14,7 @@ This is a test harness, not a product.
 - Vue 3.5 · Vue Router 5 · Pinia
 - Vite 8 · Vitest · TypeScript (`vue-tsc`)
 - Tailwind CSS **v4** (via `@tailwindcss/vite`)
-- Puik 2.8.1
+- Puik 2.9 (theme 3.0, resolver 10)
 - **pnpm** as the package manager
 
 ## Getting started
@@ -43,8 +43,6 @@ pnpm format       # Prettier on src/
 - **Styling uses Tailwind v4.** In `src/style.css`, `@import "@prestashopcorp/puik-theme"`
   must come *before* `@import "tailwindcss"` (the theme emits font `@import` rules
   that must stay at the top of the file).
-- The production build prints one harmless `Invalid media query` warning coming
-  from `puik-theme` itself (upstream Puik bug, not this project).
 
 ## IDE setup
 
